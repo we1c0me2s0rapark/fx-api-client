@@ -1,0 +1,6 @@
+{
+  "name": "C++ FX API Client",
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-ubuntu-24.04",
+  "features": {},
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev rapidjson-dev"
+}
