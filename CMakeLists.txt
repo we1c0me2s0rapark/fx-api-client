@@ -13,6 +13,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 # Find dependencies
 find_package(CURL REQUIRED)
+find_package(nlohmann_json CONFIG REQUIRED)
 
 # Executable
 add_executable(fx_api_client
@@ -29,4 +30,5 @@ target_include_directories(fx_api_client
 target_link_libraries(fx_api_client
     PRIVATE
     CURL::libcurl
+    nlohmann_json::nlohmann_json
 )
